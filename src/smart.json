@@ -46,6 +46,7 @@
         "Description[tr]": "Depolama aygıtı sağlığı izleme",
         "Description[ug]": "ساقلىغۇچ ئۈسكۈنە ساغلاملىقىنى كۆزىتىش",
         "Description[uk]": "Спостереження за станом пристроїв для зберігання даних",
+        "Description[uz]": "Saqlaş qurilmasi salomatligini kuzatiş",
         "Description[zh_CN]": "存储设备健康状况监测",
         "Description[zh_TW]": "儲存裝置健康狀態監控",
         "Icon": "preferences-smart-status",
@@ -99,6 +100,7 @@
         "Name[tr]": "SMART",
         "Name[ug]": "SMART",
         "Name[uk]": "SMART",
+        "Name[uz]": "SMART",
         "Name[zh_CN]": "SMART",
         "Name[zh_TW]": "SMART"
     },
