@@ -1,0 +1,159 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_disks\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 02:59+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: instabilities.cpp:27
+#, kde-format
+msgctxt "@label"
+msgid "Prefail attributes <= threshold."
+msgstr "Nosozlikdan oldingi atributlar <= çegara qiymati."
+
+#: instabilities.cpp:31
+#, kde-format
+msgctxt "@label"
+msgid ""
+"SMART status check returned 'DISK OK' but we found that some (usage or "
+"prefail) attributes have been <= threshold at some time in the past."
+msgstr ""
+"SMART holati tekşiruvi 'DISK OK' qaytardi, ammo ötmişda baʼzi (foydalaniş "
+"yoki nosozlikdan oldingi) atributlar çegara qiymatidan (<=) past bölganligi "
+"aniqlandi."
+
+#: instabilities.cpp:33
+#, kde-format
+msgctxt "@label"
+msgid "The device error log contains records of errors."
+msgstr "Qurilma xatolar jurnalida xatolar qaydlari mavjud."
+
+#: instabilities.cpp:37
+#, kde-format
+msgctxt "@label"
+msgid ""
+"The device self-test log contains records of errors. [ATA only] Failed self-"
+"tests outdated by a newer successful extended self-test are ignored."
+msgstr "Qurilmaning özini-özi tekşiriş jurnalida xatoliklar qayd etilgan."
+
+#: kcm/ui/main.qml:36
+msgctxt "@action/button action button to start partition manager"
+msgid "Open Partition Manager"
+msgstr "Disk bölimlari boşqaruvçisini oçiş"
+
+#: kcm/ui/main.qml:42
+msgctxt "@action/button action button to start backup program"
+msgid "Perform Backup"
+msgstr "Zaxira nusxa oliş"
+
+#: kcm/ui/main.qml:62
+msgctxt "@info/status"
+msgid "Unable to obtain data. KDED is not running."
+msgstr "Maʼlumotlarni olib bölmadi. KDED işlamayapti."
+
+#: kcm/ui/main.qml:73
+msgctxt "@info/status"
+msgid "No S.M.A.R.T. devices found."
+msgstr "S.M.A.R.T. qurilmalari topilmadi."
+
+#: kcm/ui/main.qml:95
+msgctxt "@info"
+msgid ""
+"The SMART system of this device is reporting problems. This may be a sign of "
+"imminent device failure or data reliability being compromised. Back up your "
+"data and replace this drive as soon as possible to avoid losing any data."
+msgstr ""
+"Uşbu qurilmaning SMART tizimi muammolar haqida xabar bermoqda. Maʼlumotlarni "
+"yöqotmaslik uçun zaxiralang va diskni imkon qadar tezroq almaştiring."
+
+#: kcm/ui/main.qml:101
+msgctxt "@info %1 is a bunch of <li> with the strings from instabilities.cpp"
+msgid ""
+"<p>The SMART firmware is not reporting a failure, but there are early signs "
+"of malfunction. This might not point at imminent device failure but requires "
+"longer term analysis. Back up your data and contact the manufacturer of this "
+"disk, or replace it preemptively just to be safe.</p><ul>%1</ul>"
+msgstr ""
+"<p>SMART dasturiy taʼminoti xatolik haqida xabar bermayapti, ammo "
+"nosozlikning dastlabki belgilari mavjud. Maʼlumotlaringizni zaxiralang va "
+"xavfsizlik uçun uşbu diskni almaştiring.</p><ul>%1</ul>"
+
+#: kcm/ui/main.qml:107
+msgctxt "@info"
+msgid "This device appears to be working as expected."
+msgstr "Uşbu qurilma kutilgandek işlayotganga öxşaydi."
+
+#: kcm/ui/main.qml:114
+msgctxt "@action/button action button to monitor a device for smart failure"
+msgid "Monitor"
+msgstr "Kuzatiş"
+
+#: kcm/ui/main.qml:115
+msgctxt "@action/button action button to ignore smart failures for a device"
+msgid "Ignore"
+msgstr "Eʼtibor berilmasin"
+
+#: kcm/ui/main.qml:123
+msgctxt "@action/button show detailed smart report"
+msgid "Show Details"
+msgstr "Tafsilotlarni körsatiş"
+
+#: kcm/ui/ReportPage.qml:24
+msgctxt "@action:button copies all displayed text"
+msgid "Copy to Clipboard"
+msgstr "Almaşuv buferiga nusxalaş"
+
+#: smartctl.cpp:33
+#, kde-format
+msgctxt ""
+"@label description of authentication request to read SMART data. %1 is a "
+"device path e.g. /dev/sda"
+msgid "Read SMART report for storage device %1"
+msgstr "%1 xotira qurilmasi uçun SMART hisobotini öqiş"
+
+#: smartnotifier.cpp:29
+#, kde-format
+msgctxt "@title notification"
+msgid "Storage Device Problems"
+msgstr "Xotira qurilmasidagi muammolar"
+
+#: smartnotifier.cpp:32
+#, kde-kuit-format
+msgctxt ""
+"@info notification; text %1 is a pretty product name; %2 the device path e."
+"g. /dev/sda"
+msgid ""
+"The storage device <emphasis>%1</emphasis> (<filename>%2</filename>) is "
+"likely to fail soon!"
+msgstr ""
+"<emphasis>%1</emphasis> (<filename>%2</filename>) xotira qurilmasi tez orada "
+"işdan çiqişi mumkin!"
+
+#: smartnotifier.cpp:37
+#, kde-kuit-format
+msgctxt ""
+"@info notification; text %1 is a pretty product name; %2 the device path e."
+"g. /dev/sda"
+msgid ""
+"The storage device <emphasis>%1</emphasis> (<filename>%2</filename>) is "
+"showing indications of instability."
+msgstr ""
+"<emphasis>%1</emphasis> (<filename>%2</filename>) xotira qurilmasi "
+"beqarorlik belgilarini körsatmoqda."
+
+#: smartnotifier.cpp:44
+#, kde-format
+msgctxt "@action:button notification action to manage device problems"
+msgid "Manage"
+msgstr "Boşqariş"
