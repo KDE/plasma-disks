@@ -35,5 +35,4 @@ target_link_libraries(kcm_disks PRIVATE
     KF6::CoreAddons
     KF6::I18n
     KF6::KCMUtilsQuick
-    KF6::Solid
 )
