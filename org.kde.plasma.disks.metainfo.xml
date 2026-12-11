@@ -88,7 +88,7 @@
   <summary xml:lang="ka">მყარის დისკების ჯანმრთელობის თვალყურის დევნება KDE Plasma-სთვის</summary>
   <summary xml:lang="ko">KDE Plasma용 하드 디스크 상태 모니터링</summary>
   <summary xml:lang="lt">Standžiųjų diskų būsenos stebėjimas KDE Plasma aplinkoje</summary>
-  <summary xml:lang="lv">KDE „Plasma“ cieto diska veselības pārraudzības rīks</summary>
+  <summary xml:lang="lv">KDE „Plasma“ cieto disku veselības pārraudzība</summary>
   <summary xml:lang="nl">Monitoren van welzijn van vaste schijf voor KDE Plasma</summary>
   <summary xml:lang="nn">Overvaking av harddisk-helse for KDE Plasma</summary>
   <summary xml:lang="pa">KDE ਪਲਾਜ਼ਮਾ ਲਈ ਹਾਰਡ ਡਿਸਕ ਦੀ ਸਥਿਤੀ ਦੀ ਨਿਗਰਾਨੀ</summary>
@@ -197,7 +197,7 @@
       <caption xml:lang="ka">Plasma Disks-ის Info Center-ის მოდული დისკების მდგომარეობის საჩვენებლად.</caption>
       <caption xml:lang="ko">Plasma 디스크 정보 센터 모듈에서는 장치 상태를 표시합니다.</caption>
       <caption xml:lang="lt">Plasma diskų informacinio centro modulis atvaizduojantis įtaisų būseną.</caption>
-      <caption xml:lang="lv">Ierīču statuss „Plasma“ disku informācijas centra modulī</caption>
+      <caption xml:lang="lv">Ierīču statuss „Plasma“ disku informācijas centra modulī.</caption>
       <caption xml:lang="nl">De module Plasma Disks Info Center laat de status van apparaten zien.</caption>
       <caption xml:lang="nn">Plasma Disks-informasjonssenter­modulen viser helsetilstanden til lagringseiningar</caption>
       <caption xml:lang="pa">ਡਿਵਾਈਸਾਂ ਦੀ ਸਥਿਤੀ ਵੇਖਾਉਣ ਲਈ ਪਲਾਜ਼ਮਾ ਡਿਸਕ ਜਾਣਕਾਰੀ ਕੇਂਦਰ ਮੋਡੀਊਲ ਹੈ।</caption>
