@@ -60,7 +60,7 @@ msgstr "Atvērt nodalījumu pārvaldnieku"
 #: kcm/ui/main.qml:42
 msgctxt "@action/button action button to start backup program"
 msgid "Perform Backup"
-msgstr "Dublēt"
+msgstr "Veikt dublēšanu"
 
 #: kcm/ui/main.qml:62
 msgctxt "@info/status"
@@ -92,8 +92,8 @@ msgid ""
 "longer term analysis. Back up your data and contact the manufacturer of this "
 "disk, or replace it preemptively just to be safe.</p><ul>%1</ul>"
 msgstr ""
-"<p>SMART aparātprogrammatūra neziņo par ierīces darbības kļūdām, bet pastāv "
-"agrīnas zīmes par nepareizu darbību. Tas var nenozīmēt nenovēršamu ierīces "
+"<p>SMART aparātprogrammatūra neziņo par ierīces darbības kļūdām, bet ir "
+"agrīnas darbības traucējumu pazīmes. Tas var nenozīmēt nenovēršamu ierīces "
 "avāriju, tomēr prasa garāka termiņa analīzi. Izveidojiet savu datu dublējumu "
 "un sazinieties ar šī diska ražotāju vai drošības nolūkos to savlaicīgi "
 "nomainiet.</p><ul>%1</ul>"
@@ -158,7 +158,7 @@ msgid ""
 "The storage device <emphasis>%1</emphasis> (<filename>%2</filename>) is "
 "showing indications of instability."
 msgstr ""
-"Krātuves ierīce  <emphasis>%1</emphasis> (<filename>%2</filename>) izrāda "
+"Krātuves ierīce <emphasis>%1</emphasis> (<filename>%2</filename>) izrāda "
 "stabilitātes trūkuma pazīmes."
 
 #: smartnotifier.cpp:44
