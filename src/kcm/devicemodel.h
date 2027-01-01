@@ -56,7 +56,7 @@ private:
     void initRoleNames(QObject *object);
 
     QHash<int, QByteArray> m_roles;
-    QHash<int, QByteArray> m_objectPoperties;
+    QHash<int, QByteArray> m_objectProperties;
     QHash<int, int> m_signalIndexToProperties;
 
     OrgFreedesktopDBusObjectManagerInterface *m_iface = nullptr;

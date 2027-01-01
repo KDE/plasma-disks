@@ -7,7 +7,7 @@
 #include "org.kde.kded.smart.Device.h"
 
 // TODO: look into refactoring the dbus logic out maybe.
-//   It could probably sit in a different object that controls the Model, that way modelling
+//   It could probably sit in a different object that controls the Model, that way modeling
 //   would be more separate from the actual data access.
 DeviceModel::DeviceModel(QObject *parent)
     : QAbstractListModel(parent)
@@ -49,7 +49,7 @@ QVariant DeviceModel::data(const QModelIndex &index, int role) const
     if (role == ObjectRole) {
         return QVariant::fromValue(obj);
     }
-    const QByteArray prop = m_objectPoperties.value(role);
+    const QByteArray prop = m_objectProperties.value(role);
     if (prop.isEmpty()) {
         return QVariant();
     }
@@ -65,7 +65,7 @@ bool DeviceModel::setData(const QModelIndex &index, const QVariant &value, int r
     if (role == ObjectRole) {
         return false; // cannot set object!
     }
-    const QByteArray prop = m_objectPoperties.value(role);
+    const QByteArray prop = m_objectProperties.value(role);
     if (prop.isEmpty()) {
         return false;
     }
@@ -156,7 +156,7 @@ void DeviceModel::addObject(const QDBusObjectPath &dbusPath, const KDBusObjectMa
                     // Technically we need an event filter to monitor dynamic prop changes,
                     // but since this is the only place they can change we'll take a shortcut
                     // and notify the views immediately.
-                    const int role = m_objectPoperties.key(it.key().toLatin1(), -1);
+                    const int role = m_objectProperties.key(it.key().toLatin1(), -1);
                     Q_ASSERT(role != -1);
                     const int index = m_objects.indexOf(obj);
                     Q_ASSERT(index != -1);
@@ -198,7 +198,7 @@ void DeviceModel::initRoleNames(QObject *object)
         QMetaProperty property = mo.property(i);
         QString name = QLatin1String(property.name());
         m_roles[++maxEnumValue] = name.toLatin1();
-        m_objectPoperties.insert(maxEnumValue, property.name());
+        m_objectProperties.insert(maxEnumValue, property.name());
         if (!property.hasNotifySignal()) {
             continue;
         }
@@ -206,7 +206,7 @@ void DeviceModel::initRoleNames(QObject *object)
     }
     for (const auto &dynProperty : object->dynamicPropertyNames()) {
         m_roles[++maxEnumValue] = dynProperty;
-        m_objectPoperties.insert(maxEnumValue, dynProperty);
+        m_objectProperties.insert(maxEnumValue, dynProperty);
     }
 }
 
